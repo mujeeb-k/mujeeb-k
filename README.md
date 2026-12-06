@@ -4,6 +4,12 @@ I worked on enterprise analytics and AI at SAP. Before that, I built financial m
 
 ## Research
 
+### Evaluating Agent Decisions Under Trading Constraints
+
+Built a simulated equity execution desk to test how agents manage orders as liquidity changes, including whether they respect an internal risk block after an exchange reopens. Compared LLM agents and rules-based programs on the same historical price paths. Evaluated safety violations, execution cost, and order completion separately so a completed order could still receive a failing safety assessment.
+
+[Repo](https://github.com/mujeeb-k/ALG0-public)
+
 ### Post-Training a Small Language Model in a Stateful Accounts Payable Environment
 
 Designed and released a stateful reinforcement-learning environment for accounts-payable LLM agents: business simulator, rule-based grader, procedural case generator and frozen evaluation sets.
@@ -37,24 +43,6 @@ Companies can meet staffing targets by hiring externally, moving existing employ
 Given a staffing target and budget, this application identifies qualified employees, training opportunities, and remaining hiring gaps. It compares costs and timelines, checks the evidence behind employee skills, and produces a plan using fixed, auditable rules.
 
 [Repo](https://github.com/mujeeb-k/workforce-planning-agent) · [Demo](https://workforce-planning-agent.streamlit.app/)
-
-## AI Tools
-
-### League of Agents
-
-Coding agents can change an entire codebase in minutes. Understanding and reviewing their work is much harder.
-
-League of Agents lets you run multiple coding agents in the same repository, explore your project as a zoomable map, direct agents to specific files or lines, and watch their changes as they happen. Review diffs, run tests, and keep or undo each run.
-
-[Repo](https://github.com/mujeeb-k/league-of-agents) · [Website](https://leagueofagents.dev/)
-
-### Averroes
-
-The quality of an AI's response often depends on how clearly you communicate what you need.
-
-Averroes adds a separate AI coach to a chat application. It reviews your conversation, identifies missing context or unclear instructions, and suggests better prompts. The 0 → 1 mode helps brainstorm rough ideas into clear instructions before you start something bigger.
-
-[Repo](https://github.com/mujeeb-k/averroes-public) · [Demo](https://averroes-llm.vercel.app/)
 
 ## Quantitative Finance
 
