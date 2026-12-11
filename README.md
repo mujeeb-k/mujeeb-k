@@ -6,9 +6,11 @@ I'm currently exploring how AI/SI can help solve problems across disciplines, ra
 
 ### Minimum variance near complete mixability: a sharp cubic law for a mixture of two uniforms
 
-Three identically distributed random variables can sometimes be coupled to have a constant sum. When a perturbation of size δ makes that impossible, the minimum variance of the sum is (144/25)δ³ to leading order, with matching explicit bounds. The lower bound is formalized in Lean 4.
+How much variance is unavoidable when three identically distributed random variables can no longer be coupled to have a constant sum?
 
-[Code and Lean proof](https://github.com/mujeeb-k/mixability-cubic-law)
+For a family of mixtures of two uniform distributions, I prove that the minimum variance of the sum is $(144/25)\delta^3 + O(\delta^4)$ as the perturbation $\delta$ tends to zero. The proof establishes matching upper and lower bounds to leading order.
+
+[Code and Lean 4 proof of the lower bound](https://github.com/mujeeb-k/mixability-cubic-law)
 
 ### Evaluating Agent Decisions Under Trading Constraints
 
