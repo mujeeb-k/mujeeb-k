@@ -1,6 +1,6 @@
 # Hi, I'm Mujeeb
 
-I'm currently exploring how AI/SI can help solve problems across disciplines, ranging from mathematical probability to quantitative finance and software engineering.
+I worked on enterprise analytics and AI at SAP. Before that, I built financial models and software to measure portfolio risk, value bonds, and analyze trading performance. I'm currently exploring how AI/SI can help solve problems across disciplines, ranging from mathematical probability to quantitative finance and software engineering.
 
 ## Research
 
