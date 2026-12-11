@@ -1,8 +1,14 @@
 # Hi, I'm Mujeeb
 
-I worked on enterprise analytics and AI at SAP. Before that, I built financial models and software to measure portfolio risk, value bonds, and analyze trading performance. I'm now researching and experimenting with AI/SI
+I'm currently exploring how AI/SI can help solve problems across disciplines, ranging from mathematical probability to quantitative finance and software engineering.
 
 ## Research
+
+### Minimum variance near complete mixability: a sharp cubic law for a mixture of two uniforms
+
+Three identically distributed random variables can sometimes be coupled to have a constant sum. When a perturbation of size δ makes that impossible, the minimum variance of the sum is (144/25)δ³ to leading order, with matching explicit bounds. The lower bound is formalized in Lean 4.
+
+[Code and Lean proof](https://github.com/mujeeb-k/mixability-cubic-law)
 
 ### Evaluating Agent Decisions Under Trading Constraints
 
