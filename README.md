@@ -4,8 +4,6 @@ My research interests include dependence uncertainty, decision-making under unce
 
 I previously worked on portfolio risk modeling, fixed income valuation and trade execution. At SAP, I worked on enterprise applications of AI and analytics.
 
-I hold an MS in Quantitative Finance from Fordham University and a bachelor's degree in Computer Science.
-
 ## Research
 
 ### Minimum variance near complete mixability: a sharp cubic law for a mixture of two uniforms
@@ -14,7 +12,7 @@ How much variance is unavoidable when three identically distributed random varia
 
 For a family of mixtures of two uniform distributions, I prove that the minimum variance of the sum is $(144/25)\delta^3 + O(\delta^4)$ as the perturbation $\delta$ tends to zero. The proof establishes matching upper and lower bounds to leading order.
 
-[Paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808678) · [Full text](https://mujeeb-k.github.io/#mixability) · [Code and Lean 4 proof of the lower bound](https://github.com/mujeeb-k/mixability-cubic-law)
+[Paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808678) · [Code and Lean 4 proof of the lower bound](https://github.com/mujeeb-k/mixability-cubic-law)
 
 ### Evaluating Agent Decisions Under Trading Constraints
 
