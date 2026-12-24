@@ -54,4 +54,6 @@ A workforce planning application that compares hiring, retraining and internal t
 
 - **[League of Agents](https://github.com/mujeeb-k/league-of-agents)** — A visual interface for directing coding agents, reviewing changes across a codebase and identifying edits outside the assigned scope. [Website](https://leagueofagents.dev/)
 
+- **[Averroes](https://github.com/mujeeb-k/averroes-public)** — A chat application with a second model that reviews each exchange, points out what the prompt left unclear and rewrites it when it is too vague to answer well. A separate mode turns a rough idea into a full prompt before the chat starts. [Demo](https://averroes-llm.vercel.app/)
+
 - **[Eagleview](https://github.com/mujeeb-k/eagleview-rpa)** — Converts workflows discovered by AI agents into reusable programs that execute without further model calls, with application state checks and human intervention when required.
