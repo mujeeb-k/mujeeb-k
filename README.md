@@ -2,7 +2,7 @@
 
 My research interests include dependence uncertainty, decision-making under uncertainty and the evaluation of AI agents.
 
-I previously worked on portfolio risk modeling, fixed income valuation and trade execution. At SAP, I worked on enterprise applications of AI and analytics.
+I previously worked on portfolio risk modeling, fixed income valuation and trade execution. At SAP, I worked on enterprise AI and analytics.
 
 ## Research
 
